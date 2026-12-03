@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.16](https://github.com/iaa-inc/frankenphp/compare/v1.0.15...v1.0.16) (2026-12-03)
+
+
+### Miscellaneous Chores
+
+* frankenphp:1.14.1-php8.5.13 ([2a9f3b0](https://github.com/iaa-inc/frankenphp/commit/2a9f3b081fa131f968dab350bb33e4932f93ecd6))
+
 ## [1.0.15](https://github.com/iaa-inc/frankenphp/compare/v1.0.14...v1.0.15) (2026-11-19)
 
 
